@@ -1,0 +1,18 @@
+{
+  "collectionName": "block_catalogreference_components",
+  "info": {
+    "displayName": "Catalog Reference",
+    "category": "Blocks",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "referenceType": {
+      "type": "enumeration",
+      "enum": ["product", "service", "person", "video"]
+    }
+  }
+}

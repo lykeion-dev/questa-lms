@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "messages",
+  "info": {
+    "singularName": "message",
+    "pluralName": "messages",
+    "displayName": "Message",
+    "description": "個人メッセージ"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "subject": {
+      "type": "string",
+      "required": true
+    },
+    "body": {
+      "type": "text",
+      "required": true
+    },
+    "sender": {
+      "type": "relation",
+      "target": "plugin::users-permissions.user",
+      "relation": "manyToOne"
+    },
+    "recipient": {
+      "type": "relation",
+      "target": "plugin::users-permissions.user",
+      "relation": "manyToOne"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false
+    },
+    "replyTo": {
+      "type": "relation",
+      "target": "api::message.message",
+      "relation": "oneToOne"
+    }
+  }
+}

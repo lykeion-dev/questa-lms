@@ -1,0 +1,16 @@
+{
+  "collectionName": "block_qalist_components",
+  "info": {
+    "displayName": "QA List",
+    "category": "Blocks",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "qas": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.qa-pair"
+    }
+  }
+}

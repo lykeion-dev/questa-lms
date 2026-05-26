@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_page_pricing_tables",
+  "info": {
+    "displayName": "Pricing Table",
+    "icon": "dollar-sign",
+    "description": "Pricing plan comparison table"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "plans": {
+      "type": "json"
+    }
+  }
+}

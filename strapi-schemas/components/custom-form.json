@@ -1,0 +1,18 @@
+{
+  "collectionName": "block_customform_components",
+  "info": {
+    "displayName": "Custom Form",
+    "category": "Blocks",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "formType": {
+      "type": "enumeration",
+      "enum": ["contact", "trial", "document_request"]
+    },
+    "webhookUrl": {
+      "type": "string"
+    }
+  }
+}

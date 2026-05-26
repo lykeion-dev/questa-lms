@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "handouts",
+  "info": {
+    "singularName": "handout",
+    "pluralName": "handouts",
+    "displayName": "Handout",
+    "description": "配布物"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images", "files", "videos"]
+    },
+    "createdBy": {
+      "type": "relation",
+      "target": "plugin::users-permissions.user",
+      "relation": "manyToOne"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "notifications",
+  "info": {
+    "singularName": "notification",
+    "pluralName": "notifications",
+    "displayName": "Notification",
+    "description": "通知"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "body": {
+      "type": "text"
+    },
+    "recipient": {
+      "type": "relation",
+      "target": "api::student.student",
+      "relation": "manyToOne"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "assignment",
+        "grade",
+        "reminder",
+        "announcement"
+      ],
+      "default": "reminder"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false
+    },
+    "sentVia": {
+      "type": "enumeration",
+      "enum": [
+        "app",
+        "line",
+        "both"
+      ],
+      "default": "app"
+    },
+    "site": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::site.site"
+    }
+  }
+}

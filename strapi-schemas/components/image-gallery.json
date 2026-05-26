@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_page_image_galleries",
+  "info": {
+    "displayName": "Image Gallery",
+    "icon": "images",
+    "description": "Image gallery with multiple images"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": ["images"]
+    }
+  }
+}

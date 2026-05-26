@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_page_video_players",
+  "info": {
+    "displayName": "Video Player",
+    "icon": "play",
+    "description": "Embedded video player"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "videoUrl": {
+      "type": "string",
+      "required": true
+    },
+    "poster": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

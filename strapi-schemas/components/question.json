@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_test_questions",
+  "info": {
+    "displayName": "Test Question",
+    "icon": "question"
+  },
+  "options": {},
+  "attributes": {
+    "questionText": {
+      "type": "richtext"
+    },
+    "questionType": {
+      "type": "enumeration",
+      "enum": ["multiple_choice", "multi_choice", "short_answer", "essay", "reorder", "image_upload"]
+    },
+    "choices": {
+      "type": "component",
+      "repeatable": true,
+      "component": "test.choice"
+    },
+    "correctAnswer": {
+      "type": "text"
+    },
+    "score": {
+      "type": "integer",
+      "default": 1
+    },
+    "explanation": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "allowedTypes": ["images"]
+    },
+    "order": {
+      "type": "json"
+    }
+  }
+}

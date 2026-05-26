@@ -1,0 +1,21 @@
+{
+  "collectionName": "shared_seo_components",
+  "info": {
+    "displayName": "SEO",
+    "category": "Shared",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "ogImage": {
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

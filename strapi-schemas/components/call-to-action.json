@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_page_call_to_actions",
+  "info": {
+    "displayName": "Call to Action",
+    "icon": "cursor-click",
+    "description": "CTA button or section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonUrl": {
+      "type": "string"
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

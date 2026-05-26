@@ -1,0 +1,23 @@
+{
+  "collectionName": "block_textimage_components",
+  "info": {
+    "displayName": "Text Image",
+    "category": "Blocks",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": ["image_left", "image_right", "stacked"],
+      "default": "stacked"
+    }
+  }
+}

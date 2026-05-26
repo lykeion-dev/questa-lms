@@ -1,0 +1,86 @@
+{
+  "kind": "collectionType",
+  "collectionName": "assignments",
+  "info": {
+    "singularName": "assignment",
+    "pluralName": "assignments",
+    "displayName": "Assignment",
+    "description": "課題"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "tutor": {
+      "type": "relation",
+      "target": "api::tutor.tutor",
+      "relation": "manyToOne"
+    },
+    "student": {
+      "type": "relation",
+      "target": "api::student.student",
+      "relation": "manyToOne"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["assigned", "submitted", "reviewed", "completed"],
+      "default": "assigned",
+      "required": true
+    },
+    "dueDate": {
+      "type": "date"
+    },
+    "maxScore": {
+      "type": "integer"
+    },
+    "submission": {
+      "type": "text"
+    },
+    "submittedAt": {
+      "type": "datetime"
+    },
+    "reviewNotes": {
+      "type": "text"
+    },
+    "reviewedAt": {
+      "type": "datetime"
+    },
+    "completionConfirmedAt": {
+      "type": "datetime"
+    },
+    "attachments": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
+    },
+    "site": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::site.site"
+    },
+    "comments": {
+      "type": "component",
+      "repeatable": true,
+      "component": "study-plan.tutor-comment"
+    },
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "study-plan.assignment-image"
+    }
+  }
+}

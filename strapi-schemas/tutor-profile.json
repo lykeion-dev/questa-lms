@@ -1,0 +1,82 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tutor_profiles",
+  "info": {
+    "singularName": "tutor-profile",
+    "pluralName": "tutor-profiles",
+    "displayName": "Tutor Profile"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "phone": {
+      "type": "string"
+    },
+    "subjects": {
+      "type": "json",
+      "required": true
+    },
+    "bio": {
+      "type": "text"
+    },
+    "qualifications": {
+      "type": "text"
+    },
+    "pricePerHour": {
+      "type": "integer",
+      "required": true
+    },
+    "experience": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "decimal",
+      "default": 0
+    },
+    "reviewCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "avatar": {
+      "type": "media",
+      "multiple": false
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "pending",
+        "approved",
+        "suspended"
+      ],
+      "default": "pending"
+    },
+    "availableSlots": {
+      "type": "json"
+    },
+    "site": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::site.site"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "lessonCapacities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::tutor-lesson-capacity.tutor-lesson-capacity",
+      "mappedBy": "tutor"
+    }
+  }
+}

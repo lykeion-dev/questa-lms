@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_study_plan_student_comments",
+  "info": {
+    "displayName": "Student Comment",
+    "icon": "chat"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "createdAt": {
+      "type": "datetime"
+    },
+    "student": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::student.student"
+    }
+  }
+}

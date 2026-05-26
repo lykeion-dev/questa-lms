@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "delivery_modes",
+  "info": {
+    "singularName": "delivery-mode",
+    "pluralName": "delivery-modes",
+    "displayName": "Delivery Mode",
+    "description": "授業の実施モード（オンライン・教室等）。SaaS展開を見据えカスタマイズ可能"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "requiresLink": {
+      "type": "boolean",
+      "default": false
+    },
+    "requiresLocation": {
+      "type": "boolean",
+      "default": false
+    },
+    "icon": {
+      "type": "string"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "site": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::site.site"
+    }
+  }
+}

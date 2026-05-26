@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_page_text_blocks",
+  "info": {
+    "displayName": "Text Block",
+    "icon": "align-left",
+    "description": "Rich text content block"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "body": {
+      "type": "richtext"
+    }
+  }
+}

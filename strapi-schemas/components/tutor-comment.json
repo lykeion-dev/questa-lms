@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_study_plan_tutor_comments",
+  "info": {
+    "displayName": "Tutor Comment",
+    "icon": "comment"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "createdAt": {
+      "type": "datetime"
+    },
+    "tutor": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::tutor-profile.tutor-profile"
+    }
+  }
+}

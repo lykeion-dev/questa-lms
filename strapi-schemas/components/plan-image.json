@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_study_plan_plan_images",
+  "info": {
+    "displayName": "Plan Image",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "allowedTypes": ["images"],
+      "required": true
+    },
+    "caption": {
+      "type": "string"
+    },
+    "uploadedBy": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "createdAt": {
+      "type": "datetime"
+    }
+  }
+}

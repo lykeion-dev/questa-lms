@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "lesson_types",
+  "info": {
+    "singularName": "lesson-type",
+    "pluralName": "lesson-types",
+    "displayName": "Lesson Type",
+    "description": "授業タイプ（個別・集団・自立等）。SaaS展開を見据えカスタマイズ可能"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "maxStudents": {
+      "type": "integer"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "site": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::site.site"
+    },
+    "lessons": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::lesson.lesson",
+      "mappedBy": "lessonType"
+    }
+  }
+}
